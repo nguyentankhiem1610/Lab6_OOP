@@ -1,0 +1,14 @@
+D:\OOP6\bin\Debug\net8.0\OOP6.exe
+D:\OOP6\bin\Debug\net8.0\OOP6.deps.json
+D:\OOP6\bin\Debug\net8.0\OOP6.runtimeconfig.json
+D:\OOP6\bin\Debug\net8.0\OOP6.dll
+D:\OOP6\bin\Debug\net8.0\OOP6.pdb
+D:\OOP6\obj\Debug\net8.0\OOP6.GeneratedMSBuildEditorConfig.editorconfig
+D:\OOP6\obj\Debug\net8.0\OOP6.AssemblyInfoInputs.cache
+D:\OOP6\obj\Debug\net8.0\OOP6.AssemblyInfo.cs
+D:\OOP6\obj\Debug\net8.0\OOP6.csproj.CoreCompileInputs.cache
+D:\OOP6\obj\Debug\net8.0\OOP6.dll
+D:\OOP6\obj\Debug\net8.0\refint\OOP6.dll
+D:\OOP6\obj\Debug\net8.0\OOP6.pdb
+D:\OOP6\obj\Debug\net8.0\OOP6.genruntimeconfig.cache
+D:\OOP6\obj\Debug\net8.0\ref\OOP6.dll
